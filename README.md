@@ -1,5 +1,9 @@
 # Informe de Auditoría de Red Wi-Fi Insegura
 
+## Capturas de evidencia
+-![captura1](captura1.png)
+-![captura2](captura2.png)
+
 ## Introducción
 Análisis de una petición web desde la pestaña Red del navegador después de recargar para ver qué datos se muestran y qué pasa al usar redes Wi-Fi públicas.
 
