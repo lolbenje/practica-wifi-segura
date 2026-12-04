@@ -25,7 +25,7 @@ El sitio web utiliza el protocolo HTTP/1.1 y ademas como se puede ver en las cap
   * Server (Apache/2.4.68 ())
   * Content-Type (text/html; charset=UTF-8).
 # Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
-###En estas capturas se puede ver la informacion que nombre, como el metodo, el host, el user-Agent y los headers
+### En estas capturas se puede ver la informacion que nombre, como el metodo, el host, el user-Agent y los headers
 -![captura3](captura3.png)
 -![captura1](captura1.png)
 -![captura2](captura2.png)
