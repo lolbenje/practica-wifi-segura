@@ -1,19 +1,19 @@
 # Informe de Auditoría de Red Wi-Fi Insegura
 
-## Introducción
+# Introducción
 En este trabajo se analizo una pagina web http, ademas de documentar los peligros de navegar en una red wifi publica
 
-## Sitio analizado
+# Sitio analizado
 - URL: http://wonderousgoodglowingstars.neverssl.com/online/
-## Evidencia observada
+# Evidencia observada
 Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude ver toda esta evidencia:
-# Método: 
+### Método: 
 - GET
-# Host: 
+### Host: 
 - wonderousgoodglowingstars.neverssl.com
- # User-Agent: 
+ ### User-Agent: 
  - Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
-  # headers enviados:
+  ### headers enviados:
  * Accept
   * Accept-Encoding
   * Accept-Language
@@ -22,24 +22,24 @@ Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude 
   * If-Modified-Since
   * If-None-Match
   * Upgrade-Insecure-Requests
-  # y datos de respuesta como:
+  ### y datos de respuesta como:
   * Server (Apache/2.4.68 ())
   * Content-Type (text/html; charset=UTF-8).
-## Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
+# Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
 En estas capturas se puede ver la informacion que nombre, como el metodo, el host, el user-Agent y los headers
 -![captura3](captura3.png)
 -![captura1](captura1.png)
 -![captura2](captura2.png)
-## HTTP vs. HTTPS y su relación con la captura
+# HTTP vs. HTTPS y su relación con la captura
 HTTP envía los datos en texto plano sin cifrado, mientras que HTTPS agrega TLS para dar confidencialidad (evita que terceros lean el contenido) e integridad (permite detectar si alteran los datos en el camino). Como esta captura es sobre una petición HTTP real y no sobre HTTPS, los datos viajan sin cifrado TLS y quedan expuestos si la red no es segura.
 
-## Riesgos encontrados
+# Riesgos encontrados
 En una red Wi-Fi pública, el tráfico sin cifrar puede ser interceptado por alguien en la misma red usando técnicas como Sniffing, Man-in-the-Middle o Evil Twins. Así se pueden ver dominios, encabezados como el User-Agent, qué navegás o datos sensibles si van sin cifrar.
 
-## Cómo ayuda una VPN
+# Cómo ayuda una VPN
 Una VPN crea un túnel con cifrado y encapsulamiento entre tu equipo y el servidor VPN. Si alguien captura paquetes en Wireshark dentro de la red Wi-Fi pública, va a ver el tráfico cifrado dirigido al servidor VPN y va a dejar de ver en claro la petición GET, el Host y la URL del destino final, lo que protege el tráfico y la privacidad.
 
-## 3 Reglas de Oro
+# 3 Reglas de Oro
 1. Usar VPN en redes Wi-Fi públicas para cifrar y encapsular el tráfico en un túnel.
 2. Evitar enviar contraseñas o datos sensibles en conexiones sin cifrar o redes que no conocés.
 3. Revisar bien a qué red te conectás y no fiarte solo de que tenga contraseña para evitar redes falsas (Evil Twins) o ataques internos.
