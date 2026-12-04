@@ -1,7 +1,7 @@
 # Informe de Auditoría de Red Wi-Fi Insegura
 
 # Introducción
-En este trabajo se analizo una pagina web http, ademas de documentar los peligros de navegar en una red wifi publica
+### Navegar en redes Wi-Fi públicas sobre conexiones HTTP expone información que viaja sin cifrar ante posibles interceptaciones en la red local. Este informe documenta la inspección de tráfico de un sitio HTTP desde el navegador, analiza los riesgos de este escenario, explica cómo una VPN cifra y encapsula el recorrido de los datos y establece tres reglas básicas para proteger la conexión.
 
 # Sitio analizado
 - URL: http://wonderousgoodglowingstars.neverssl.com/online/
