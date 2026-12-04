@@ -34,10 +34,10 @@ En estas capturas se puede ver la informacion que nombre, como el metodo, el hos
 # Riesgos encontrados al navegar en HTTP en una red wifi publica
 En una red Wi-Fi pública y en una pagina HTTP que envía los datos en texto plano sin cifrado, el tráfico sin cifrar puede ser interceptado por alguien en la misma red usando técnicas como Sniffing, Man-in-the-Middle o Evil Twins. Así se pueden ver dominios, encabezados como el User-Agent, qué navegás o datos sensibles si van sin cifrar.
 
-# Cómo ayuda una VPN
+# ¿Cómo podría ayudar una VPN en este caso?
 Una VPN crea un túnel con cifrado y encapsulamiento entre tu equipo y el servidor VPN. Si alguien captura paquetes en Wireshark dentro de la red Wi-Fi pública, va a ver el tráfico cifrado dirigido al servidor VPN y va a dejar de ver en claro la petición GET, el Host y la URL del destino final, lo que protege el tráfico y la privacidad.
 
 # 3 Reglas de Oro
 1. Usar VPN en redes Wi-Fi públicas para cifrar y encapsular el tráfico en un túnel.
 2. Evitar enviar contraseñas o datos sensibles en conexiones sin cifrar o redes que no conocés.
-3. Revisar bien a qué red te conectás y no fiarte solo de que tenga contraseña para evitar redes falsas (Evil Twins) o ataques internos.
+3. Deshabilitar la reconexión automática a redes Wi-Fi abiertas, apagar el uso compartido de archivos/impresoras en el sistema operativo y olvidar la red al terminar la sesión.
