@@ -29,11 +29,10 @@ En estas capturas se puede ver la informacion que nombre, como el metodo, el hos
 -![captura3](captura3.png)
 -![captura1](captura1.png)
 -![captura2](captura2.png)
-# HTTP vs. HTTPS y su relación con la captura
-HTTP envía los datos en texto plano sin cifrado, mientras que HTTPS agrega TLS para dar confidencialidad (evita que terceros lean el contenido) e integridad (permite detectar si alteran los datos en el camino). Como esta captura es sobre una petición HTTP real y no sobre HTTPS, los datos viajan sin cifrado TLS y quedan expuestos si la red no es segura.
 
-# Riesgos encontrados
-En una red Wi-Fi pública, el tráfico sin cifrar puede ser interceptado por alguien en la misma red usando técnicas como Sniffing, Man-in-the-Middle o Evil Twins. Así se pueden ver dominios, encabezados como el User-Agent, qué navegás o datos sensibles si van sin cifrar.
+
+# Riesgos encontrados al navegar en HTTP en una red wifi publica
+En una red Wi-Fi pública y en una pagina HTTP que envía los datos en texto plano sin cifrado, el tráfico sin cifrar puede ser interceptado por alguien en la misma red usando técnicas como Sniffing, Man-in-the-Middle o Evil Twins. Así se pueden ver dominios, encabezados como el User-Agent, qué navegás o datos sensibles si van sin cifrar.
 
 # Cómo ayuda una VPN
 Una VPN crea un túnel con cifrado y encapsulamiento entre tu equipo y el servidor VPN. Si alguien captura paquetes en Wireshark dentro de la red Wi-Fi pública, va a ver el tráfico cifrado dirigido al servidor VPN y va a dejar de ver en claro la petición GET, el Host y la URL del destino final, lo que protege el tráfico y la privacidad.
