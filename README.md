@@ -13,9 +13,11 @@ Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude 
 - headers enviados: Accept, Accept-Encoding, Accept-Language, Cache-Control, Connection, If-Modified-Since, If-None-Match, Upgrade-Insecure-Requests y datos de respuesta como Server (Apache/2.4.68 ()) y Content-Type (text/html; charset=UTF-8).
 ## Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
 En estas capturas se puede ver la informacion que nombre, como el metodo, el host, el user-Agent y los headers
-#-![captura3](captura3.png)
-#-![captura1](captura1.png)
-#-![captura2](captura2.png)
+-![captura3](captura3.png)
+br
+-![captura1](captura1.png)
+br
+-![captura2](captura2.png)
 ## HTTP vs. HTTPS y su relación con la captura
 HTTP envía los datos en texto plano sin cifrado, mientras que HTTPS agrega TLS para dar confidencialidad (evita que terceros lean el contenido) e integridad (permite detectar si alteran los datos en el camino). Como esta captura es sobre una petición HTTP real y no sobre HTTPS, los datos viajan sin cifrado TLS y quedan expuestos si la red no es segura.
 
