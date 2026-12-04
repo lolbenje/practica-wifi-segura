@@ -7,8 +7,9 @@ En este trabajo se analizo una pagina web http, ademas de documentar los peligro
 - URL: http://wonderousgoodglowingstars.neverssl.com/online/
 # Evidencia observada
 Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude ver toda esta evidencia:
-### Método: 
-- GET
+## ¿Qué protocolo utiliza el sitio? ¿Es HTTP o HTTPS?
+-El sitio web utiliza el protocolo HTTP/1.1 y ademas como se puede ver en las capturas, el sitio web es HTTP y eso se lo puede verificar con el comienzo de la URL el cual es http://wonderousgoodglowingstars.neverssl.com/online/
+
 ### Host: 
 - wonderousgoodglowingstars.neverssl.com
  ### User-Agent: 
