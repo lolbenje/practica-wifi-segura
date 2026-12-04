@@ -7,10 +7,13 @@ En este trabajo se analizo una pagina web http, ademas de documentar los peligro
 - URL: http://wonderousgoodglowingstars.neverssl.com/online/
 ## Evidencia observada
 Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude ver toda esta evidencia:
-- Método: GET
-- Host: wonderousgoodglowingstars.neverssl.com
-- User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
-- headers enviados:
+# Método: 
+- GET
+# Host: 
+- wonderousgoodglowingstars.neverssl.com
+ # User-Agent: 
+ - Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
+  # headers enviados:
  * Accept
   * Accept-Encoding
   * Accept-Language
@@ -19,7 +22,7 @@ Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude 
   * If-Modified-Since
   * If-None-Match
   * Upgrade-Insecure-Requests
-  - y datos de respuesta como:
+  # y datos de respuesta como:
   * Server (Apache/2.4.68 ())
   * Content-Type (text/html; charset=UTF-8).
 ## Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
