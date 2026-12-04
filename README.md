@@ -1,25 +1,20 @@
 # Informe de Auditoría de Red Wi-Fi Insegura
 
-## Capturas de evidencia
--![captura1](captura1.png)
--![captura2](captura2.png)
-
 ## Introducción
-Análisis de una petición web desde la pestaña Red del navegador después de recargar para ver qué datos se muestran y qué pasa al usar redes Wi-Fi públicas.
+En este trabajo se analizo una pagina web http, ademas de documentar los peligros de navegar en una red wifi publica
 
 ## Sitio analizado
 - URL: http://wonderousgoodglowingstars.neverssl.com/online/
-- Host: wonderousgoodglowingstars.neverssl.com
-- Puerto: 80
-- Protocolo: HTTP (sin cifrado, Estado: 200 OK)
-
 ## Evidencia observada
-En la pestaña Red y luego Encabezados se ve:
+Al apretar F12, ir a la parte de red (network) y luego recargar la pagina, pude ver toda esta evidencia:
 - Método: GET
 - Host: wonderousgoodglowingstars.neverssl.com
 - User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
-- Otros headers: Accept, Accept-Encoding, Accept-Language, Cache-Control, Connection, If-Modified-Since, If-None-Match, Upgrade-Insecure-Requests y datos de respuesta como Server (Apache/2.4.68 ()) y Content-Type (text/html; charset=UTF-8).
-
+- headers enviados: Accept, Accept-Encoding, Accept-Language, Cache-Control, Connection, If-Modified-Since, If-None-Match, Upgrade-Insecure-Requests y datos de respuesta como Server (Apache/2.4.68 ()) y Content-Type (text/html; charset=UTF-8).
+## Capturas de evidencia tomadas al presionar F12 para inspeccionar la pagina
+En estas capturas se puede ver la informacion que nombre, como el metodo, el host, el user-Agent y los headers
+-![captura1](captura1.png)
+-![captura2](captura2.png)
 ## HTTP vs. HTTPS y su relación con la captura
 HTTP envía los datos en texto plano sin cifrado, mientras que HTTPS agrega TLS para dar confidencialidad (evita que terceros lean el contenido) e integridad (permite detectar si alteran los datos en el camino). Como esta captura es sobre una petición HTTP real y no sobre HTTPS, los datos viajan sin cifrado TLS y quedan expuestos si la red no es segura.
 
